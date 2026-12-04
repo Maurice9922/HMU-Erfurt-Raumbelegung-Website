@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:00:02.344803+01:00",
+  "updatedAt": "2026-12-04T01:00:01.765787+01:00",
   "rooms": [
     {
       "id": "P2.04",
@@ -251,24 +251,6 @@
       "id": "P3.01",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED S 26-I"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "Vorklinik EF_MED WS 25-IV"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:30",
-          "end": "17:00",
-          "person": "Vorklinik EF_MED WS 25-I"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "09:30",
@@ -290,6 +272,24 @@
           "date": "2026-12-07",
           "start": "09:45",
           "end": "11:15",
+          "person": "Vorklinik EF_MED S 26-I"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 26-III"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "15:15",
+          "person": "Vorklinik EF_MED WS 26-VII"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "09:30",
           "person": "Vorklinik EF_MED S 26-I"
         }
       ]
@@ -298,24 +298,6 @@
       "id": "P3.01L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED S 26-I"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "Vorklinik EF_MED WS 25-IV"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:30",
-          "end": "17:00",
-          "person": "Vorklinik EF_MED WS 25-I"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "09:30",
@@ -338,36 +320,30 @@
           "start": "09:45",
           "end": "11:15",
           "person": "Vorklinik EF_MED S 26-I"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 26-III"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "15:15",
+          "person": "Vorklinik EF_MED WS 26-VII"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED S 26-I"
         }
       ]
     },
     {
       "id": "P3.02",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "15:30",
-          "person": "EF_ZM_WS26-2a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "15:30",
-          "person": "EF_ZM_WS26-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:45",
-          "end": "19:00",
-          "person": "EF_ZM_WS26-1a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:45",
-          "end": "19:00",
-          "person": "EF_ZM_WS26-1b"
-        },
         {
           "date": "2026-12-04",
           "start": "08:00",
@@ -385,18 +361,6 @@
     {
       "id": "P3.07",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_ZM SoSe 26-II"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "Vorklinik EF_MED WS 25-VI"
-        },
         {
           "date": "2026-12-04",
           "start": "08:00",
@@ -426,6 +390,18 @@
           "start": "13:45",
           "end": "15:15",
           "person": "Vorklinik EF_MED WS 26-II"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED S 26-II"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "13:45",
+          "end": "15:15",
+          "person": "Vorklinik EF_MED WS 25-II"
         }
       ]
     },
@@ -527,46 +503,46 @@
       "id": "P3.12",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "08:45",
-          "person": "HMUEF Klinik S24-P-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "08:45",
-          "end": "09:30",
-          "person": "HMUEF Klinik S24-P-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:30",
-          "end": "10:15",
-          "person": "HMUEF Klinik S24-P-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "10:30",
-          "end": "11:15",
-          "person": "HMUEF Klinik S24-P-1b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:15",
-          "end": "12:00",
-          "person": "HMUEF Klinik S24-P-1b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:00",
-          "end": "12:45",
-          "person": "HMUEF Klinik S24-P-1b"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "08:45",
           "person": "HMUEF Klinik S24-P-3a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "08:45",
+          "end": "09:30",
+          "person": "HMUEF Klinik S24-P-3a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:30",
+          "end": "10:15",
+          "person": "HMUEF Klinik S24-P-3a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "10:45",
+          "end": "11:30",
+          "person": "HMUEF Klinik S24-P-1a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "11:30",
+          "end": "12:15",
+          "person": "HMUEF Klinik S24-P-1a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "12:15",
+          "end": "13:00",
+          "person": "HMUEF Klinik S24-P-1a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "13:45",
+          "end": "14:30",
+          "person": "HMUEF Klinik S24-P-2a"
         }
       ]
     },
@@ -574,30 +550,6 @@
       "id": "P3.36",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED WS 25-V"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED WS 26-VII"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "Vorklinik EF_MED WS 25-V"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:30",
-          "end": "17:00",
-          "person": "Vorklinik EF_MED WS 26-II"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "09:30",
@@ -614,6 +566,30 @@
           "start": "11:30",
           "end": "13:00",
           "person": "Vorklinik EF_MED WS 26-IV"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "13:15",
+          "end": "14:45",
+          "person": "Vorklinik EF_MED WS 26-V"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED S 26-I"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED S 26-II"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 25-I"
         }
       ]
     },
@@ -621,30 +597,6 @@
       "id": "P3.36L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED WS 25-V"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED WS 26-VII"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "Vorklinik EF_MED WS 25-V"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:30",
-          "end": "17:00",
-          "person": "Vorklinik EF_MED WS 26-II"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "09:30",
@@ -661,30 +613,36 @@
           "start": "11:30",
           "end": "13:00",
           "person": "Vorklinik EF_MED WS 26-IV"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "13:15",
+          "end": "14:45",
+          "person": "Vorklinik EF_MED WS 26-V"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED S 26-I"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED S 26-II"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 25-I"
         }
       ]
     },
     {
       "id": "P3.42",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED WS 25-IV"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED WS 25-V"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "Vorklinik EF_MED WS 25-VII"
-        },
         {
           "date": "2026-12-04",
           "start": "08:00",
@@ -708,6 +666,24 @@
           "start": "11:30",
           "end": "13:00",
           "person": "EF_ZM_SoSe26-2a"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "15:15",
+          "person": "EF_ZM_SoSe26-1a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 25-IV"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "13:45",
+          "end": "15:15",
+          "person": "Vorklinik EF_MED WS 25-III"
         }
       ]
     },
@@ -762,46 +738,46 @@
       "id": "P4.01-03",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "12:00",
-          "person": "EF_Med_WS25-4b"
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "10:15",
+          "person": "EF_ZM_SoSe26-1a"
         },
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "12:00",
-          "person": "EF_Med_WS25-5a"
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "10:15",
+          "person": "EF_ZM_SoSe26-1b"
         },
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "12:00",
-          "person": "EF_Med_WS25-5b"
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "10:15",
+          "person": "EF_ZM_SoSe26-2a"
         },
         {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
+          "date": "2026-12-04",
+          "start": "11:30",
+          "end": "13:45",
+          "person": "EF_Med_SoSe26-2b"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "11:30",
+          "end": "13:45",
+          "person": "EF_Med_SoSe26-3a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "11:30",
+          "end": "13:45",
+          "person": "EF_Med_SoSe26-3b"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "08:00",
+          "end": "10:15",
           "person": "EF_Med_WS26-1a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS26-1b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS26-2a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS26-2b"
         }
       ]
     },
@@ -809,24 +785,6 @@
       "id": "P4.08-11",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS26-3b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "14:45",
-          "end": "17:00",
-          "person": "EF_Med_WS26-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "17:15",
-          "end": "19:30",
-          "person": "EF_Med_WS26-4a"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "10:15",
@@ -849,6 +807,24 @@
           "start": "10:30",
           "end": "12:45",
           "person": "EF_ZM_WS26-2b"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "16:00",
+          "person": "EF_ZM_WS26-3a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "13:45",
+          "end": "16:00",
+          "person": "EF_Med_WS26-2a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "16:15",
+          "end": "18:30",
+          "person": "EF_ZM_WS26-2a"
         }
       ]
     },
@@ -856,24 +832,6 @@
       "id": "P4.08-11L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS26-3b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "14:45",
-          "end": "17:00",
-          "person": "EF_Med_WS26-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "17:15",
-          "end": "19:30",
-          "person": "EF_Med_WS26-4a"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "10:15",
@@ -896,6 +854,24 @@
           "start": "10:30",
           "end": "12:45",
           "person": "EF_ZM_WS26-2b"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "16:00",
+          "person": "EF_ZM_WS26-3a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "13:45",
+          "end": "16:00",
+          "person": "EF_Med_WS26-2a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "16:15",
+          "end": "18:30",
+          "person": "EF_ZM_WS26-2a"
         }
       ]
     },
@@ -903,24 +879,6 @@
       "id": "P4.12",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "12:00",
-          "person": "EF_Med_WS25-1b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS25-1a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED WS 25 Tutorien"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "10:15",
@@ -943,6 +901,24 @@
           "start": "15:30",
           "end": "17:45",
           "person": "EF_Med_WS25-5a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "10:15",
+          "person": "EF_Med_WS25-1b"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "10:30",
+          "end": "12:45",
+          "person": "EF_Med_WS25-2a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "13:45",
+          "end": "16:00",
+          "person": "EF_Med_WS25-5b"
         }
       ]
     },
@@ -950,24 +926,6 @@
       "id": "P4.12L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "12:00",
-          "person": "EF_Med_WS25-1b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "14:30",
-          "person": "EF_Med_WS25-1a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED WS 25 Tutorien"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "10:15",
@@ -990,6 +948,24 @@
           "start": "15:30",
           "end": "17:45",
           "person": "EF_Med_WS25-5a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "10:15",
+          "person": "EF_Med_WS25-1b"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "10:30",
+          "end": "12:45",
+          "person": "EF_Med_WS25-2a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "13:45",
+          "end": "16:00",
+          "person": "EF_Med_WS25-5b"
         }
       ]
     },
@@ -997,30 +973,6 @@
       "id": "P4.13",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "10:15",
-          "person": "Vorklinik EF_MED SS 25-III"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "16:00",
-          "person": "Vorklinik EF_MED SS 25-IV"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED WS26 Tutorien"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "ZM_Tutorien_WS26"
-        },
-        {
           "date": "2026-12-05",
           "start": "12:00",
           "end": "15:00",
@@ -1037,6 +989,30 @@
           "start": "13:45",
           "end": "15:15",
           "person": "EF_ZM_WS26-2a"
+        },
+        {
+          "date": "2027-01-13",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "EF_P_SoSe24"
+        },
+        {
+          "date": "2027-01-14",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 25-VII"
+        },
+        {
+          "date": "2027-01-14",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 25-IV"
+        },
+        {
+          "date": "2027-01-26",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 25-VII"
         }
       ]
     },
@@ -1044,30 +1020,6 @@
       "id": "P4.13L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "10:15",
-          "person": "Vorklinik EF_MED SS 25-III"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "16:00",
-          "person": "Vorklinik EF_MED SS 25-IV"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED WS26 Tutorien"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "ZM_Tutorien_WS26"
-        },
-        {
           "date": "2026-12-05",
           "start": "12:00",
           "end": "15:00",
@@ -1084,30 +1036,36 @@
           "start": "13:45",
           "end": "15:15",
           "person": "EF_ZM_WS26-2a"
+        },
+        {
+          "date": "2027-01-13",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "EF_P_SoSe24"
+        },
+        {
+          "date": "2027-01-14",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 25-VII"
+        },
+        {
+          "date": "2027-01-14",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 25-IV"
+        },
+        {
+          "date": "2027-01-26",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 25-VII"
         }
       ]
     },
     {
       "id": "P4.31",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "13:00",
-          "person": "EF_Med_WS25-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "17:00",
-          "person": "EF_Med_WS25-2a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "17:15",
-          "end": "20:30",
-          "person": "EF_Med_WS25-1b"
-        },
         {
           "date": "2026-12-04",
           "start": "08:00",
@@ -1131,6 +1089,24 @@
           "start": "16:15",
           "end": "17:00",
           "person": "HMUEF Klinik S24-P-2b"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "17:00",
+          "end": "17:45",
+          "person": "HMUEF Klinik S24-P-2b"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "17:45",
+          "end": "18:30",
+          "person": "HMUEF Klinik S24-P-2b"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "09:00",
+          "end": "09:45",
+          "person": "HMUEF Klinik S24-P-1a"
         }
       ]
     },
@@ -1185,18 +1161,6 @@
       "id": "P4.34",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "15:30",
-          "person": "EF_Med_SoSe26-2a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:45",
-          "end": "19:00",
-          "person": "EF_Med_SoSe26-3b"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "11:15",
@@ -1225,6 +1189,18 @@
           "start": "13:45",
           "end": "16:00",
           "person": "EF_Med_SoSe26-1a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "16:15",
+          "end": "18:30",
+          "person": "EF_Med_SoSe26-2b"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "19:00",
+          "end": "20:30",
+          "person": "MED Tutorien SoSe26"
         }
       ]
     },
@@ -1232,18 +1208,6 @@
       "id": "P4.34L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "15:30",
-          "person": "EF_Med_SoSe26-2a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:45",
-          "end": "19:00",
-          "person": "EF_Med_SoSe26-3b"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "11:15",
@@ -1272,36 +1236,24 @@
           "start": "13:45",
           "end": "16:00",
           "person": "EF_Med_SoSe26-1a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "16:15",
+          "end": "18:30",
+          "person": "EF_Med_SoSe26-2b"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "19:00",
+          "end": "20:30",
+          "person": "MED Tutorien SoSe26"
         }
       ]
     },
     {
       "id": "P4.35",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "HMUEF Klinik WS24-P-1a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:00",
-          "end": "14:30",
-          "person": "HMUEF Klinik WS24-P-1a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:00",
-          "end": "16:30",
-          "person": "HMUEF Klinik WS24-P-2b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "16:30",
-          "end": "18:00",
-          "person": "HMUEF Klinik WS24-P-2b"
-        },
         {
           "date": "2026-12-04",
           "start": "12:15",
@@ -1319,30 +1271,36 @@
           "start": "15:45",
           "end": "17:15",
           "person": "HMUEF Klinik WS24-P-3a"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "17:15",
+          "end": "18:45",
+          "person": "HMUEF Klinik WS24-P-3a"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "16:00",
+          "end": "17:30",
+          "person": "HMUEF Klinik WS24-P-1a"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "17:30",
+          "end": "19:00",
+          "person": "HMUEF Klinik WS24-P-1a"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "09:15",
+          "end": "10:45",
+          "person": "HMUEF Klinik WS24-P-2a"
         }
       ]
     },
     {
       "id": "P4.49",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "15:30",
-          "person": "EF_Med_WS26-4a"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "15:30",
-          "person": "EF_Med_WS26-4b"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:45",
-          "end": "19:00",
-          "person": "EF_Med_WS26-5a"
-        },
         {
           "date": "2026-12-04",
           "start": "08:00",
@@ -1366,6 +1324,24 @@
           "start": "11:30",
           "end": "14:45",
           "person": "EF_ZM_SoSe26-1b"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "12:00",
+          "end": "15:15",
+          "person": "EF_ZM_SoSe26-2a"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "15:30",
+          "end": "18:45",
+          "person": "EF_Med_SoSe26-3a"
+        },
+        {
+          "date": "2026-12-10",
+          "start": "08:00",
+          "end": "11:15",
+          "person": "EF_Med_SoSe26-1a"
         }
       ]
     },
@@ -1373,34 +1349,16 @@
       "id": "P5.01-04",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_MED S 26 - Vorlesungen"
+          "date": "2026-12-04",
+          "start": "13:00",
+          "end": "16:00",
+          "person": "Frau  Khvasta"
         },
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_MED WS 25 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED S 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
+          "date": "2026-12-07",
+          "start": "09:00",
+          "end": "11:00",
+          "person": "Frau  Khvasta"
         },
         {
           "date": "2026-12-07",
@@ -1410,6 +1368,24 @@
         },
         {
           "date": "2026-12-08",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "12:15",
+          "end": "15:30",
+          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Frau  HMU EF"
+        },
+        {
+          "date": "2026-12-09",
           "start": "09:45",
           "end": "11:15",
           "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
@@ -1420,34 +1396,16 @@
       "id": "P5.01-04L",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_MED S 26 - Vorlesungen"
+          "date": "2026-12-04",
+          "start": "13:00",
+          "end": "16:00",
+          "person": "Frau  Khvasta"
         },
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_MED WS 25 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED S 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
+          "date": "2026-12-07",
+          "start": "09:00",
+          "end": "11:00",
+          "person": "Frau  Khvasta"
         },
         {
           "date": "2026-12-07",
@@ -1457,6 +1415,24 @@
         },
         {
           "date": "2026-12-08",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "12:15",
+          "end": "15:30",
+          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Frau  HMU EF"
+        },
+        {
+          "date": "2026-12-09",
           "start": "09:45",
           "end": "11:15",
           "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
@@ -1561,58 +1537,52 @@
       "id": "AP2.08",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "EF_MPT_SoSe26"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "10:30",
-          "person": "EF_KPP_WS26-I"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "10:30",
-          "person": "EF_KPP_WS26-II"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "10:30",
-          "end": "13:00",
-          "person": "EF_KPP_WS26-I"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "10:30",
-          "end": "13:00",
-          "person": "EF_KPP_WS26-II"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "EF_MPT_SoSe26"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:00",
+          "date": "2026-12-04",
+          "start": "07:00",
           "end": "20:00",
           "person": "Frau  Dr. Tannert"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "15:30",
+          "person": "WF Smart-Watch basierte Erfassung von Kreislaufparametern WS 26/27"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "16:15",
+          "person": "EF_KPP_WS26-1"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "13:45",
+          "end": "16:15",
+          "person": "EF_KPP_WS26-2"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "19:00",
+          "end": "20:30",
+          "person": "MED Tutorien SoSe26"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "09:45",
+          "end": "13:00",
+          "person": "EF_KPP_WS26-II"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "19:00",
+          "end": "20:30",
+          "person": "MED WS 25 Tutorien"
         }
       ]
     },
     {
       "id": "AP2.09",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "EF_MPT_SoSe26"
-        },
         {
           "date": "2026-12-04",
           "start": "09:00",
@@ -1648,42 +1618,18 @@
           "start": "11:30",
           "end": "13:45",
           "person": "HMUEF Klinik WS24-P-2b"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "14:00",
+          "end": "16:15",
+          "person": "HMUEF Klinik WS24-P-3a"
         }
       ]
     },
     {
       "id": "AP2.12",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "EF_P_WS26-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "EF_P_WS26-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "EF_P_WS26-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "EF_P_WS25-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "17:00",
-          "end": "20:00",
-          "person": "Frau  Dr. Tannert"
-        },
         {
           "date": "2026-12-04",
           "start": "09:00",
@@ -1695,6 +1641,36 @@
           "start": "13:30",
           "end": "18:00",
           "person": "MP_WS2026"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "13:30",
+          "person": "MP_WS2026"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "13:30",
+          "end": "18:00",
+          "person": "MP_WS2026"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "09:00",
+          "end": "13:30",
+          "person": "MP_WS2026"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "13:30",
+          "end": "18:00",
+          "person": "MP_WS2026"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "EF_MPT_SoSe26"
         }
       ]
     },
@@ -1753,64 +1729,52 @@
       "id": "KM2.02-03",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "EF_P_WS25-1"
+          "date": "2026-12-07",
+          "start": "08:45",
+          "end": "10:15",
+          "person": "EF_KPP_WS26-1"
         },
         {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "EF_P_WS25-2"
+          "date": "2026-12-07",
+          "start": "08:45",
+          "end": "10:15",
+          "person": "EF_KPP_WS26-2"
         },
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "EF_P_WS25-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "EF_P_WS25-2"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "11:30",
+          "date": "2026-12-07",
+          "start": "10:30",
           "end": "13:00",
-          "person": "EF_P_WS25-1"
+          "person": "EF_KPP_WS26-1"
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-07",
+          "start": "10:30",
+          "end": "13:00",
+          "person": "EF_KPP_WS26-2"
+        },
+        {
+          "date": "2026-12-07",
           "start": "13:45",
           "end": "15:15",
           "person": "HMUEF Klinik WS23 Vorlesungen"
         },
         {
-          "date": "2026-12-03",
+          "date": "2026-12-07",
           "start": "15:30",
           "end": "17:00",
           "person": "HMUEF Klinik WS23 Vorlesungen"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "17:15",
+          "end": "18:45",
+          "person": "HMUEF Klinik WS23-S-III"
         }
       ]
     },
     {
       "id": "KM2.04",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "10:00",
-          "end": "14:00",
-          "person": "Frau  Drzewicki"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "ZM_Tutorien_SoSe26"
-        },
         {
           "date": "2026-12-04",
           "start": "11:30",
@@ -1840,42 +1804,24 @@
           "start": "08:00",
           "end": "09:30",
           "person": "EF_P_SoSe26-1"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "EF_P_SoSe26-1"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "EF_P_SoSe26-1"
         }
       ]
     },
     {
       "id": "KM2.08",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "09:30",
-          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED Tutorien SoSe26"
-        },
         {
           "date": "2026-12-07",
           "start": "14:00",
@@ -1887,18 +1833,42 @@
           "start": "19:00",
           "end": "20:30",
           "person": "MED WS 25 Tutorien"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
         }
       ]
     },
     {
       "id": "V01/02",
       "bookings": [
-        {
-          "date": "2026-12-03",
-          "start": "07:00",
-          "end": "20:00",
-          "person": "Herr Tischer"
-        },
         {
           "date": "2026-12-04",
           "start": "08:00",
@@ -1934,6 +1904,12 @@
           "start": "09:45",
           "end": "11:15",
           "person": "EF_P_WS26-1"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "EF_P_WS26-1"
         }
       ]
     },
@@ -1964,30 +1940,6 @@
       "id": "V1.4",
       "bookings": [
         {
-          "date": "2026-12-03",
-          "start": "09:45",
-          "end": "12:15",
-          "person": "EF_P_SoSe26-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "12:15",
-          "end": "13:00",
-          "person": "EF_P_SoSe26-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "13:45",
-          "end": "15:15",
-          "person": "EF_P_SoSe26-1"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "15:30",
-          "end": "20:00",
-          "person": "Frau  Dr. Tannert"
-        },
-        {
           "date": "2026-12-04",
           "start": "08:00",
           "end": "09:30",
@@ -2004,6 +1956,30 @@
           "start": "11:30",
           "end": "13:00",
           "person": "EF_P_SoSe24"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "13:00",
+          "end": "16:00",
+          "person": "Frau  Schmidt"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "EF_P_SoSe26-1"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "EF_P_SoSe26-1"
+        },
+        {
+          "date": "2026-12-07",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "EF_P_SoSe26-1"
         }
       ]
     },
