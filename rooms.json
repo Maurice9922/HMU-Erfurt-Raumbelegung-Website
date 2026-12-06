@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:00:01.792878+01:00",
+  "updatedAt": "2026-12-06T01:00:02.460033+01:00",
   "rooms": [
     {
       "id": "P2.04",
@@ -960,12 +960,6 @@
       "id": "P4.13",
       "bookings": [
         {
-          "date": "2026-12-05",
-          "start": "12:00",
-          "end": "15:00",
-          "person": "Frau  Stubert"
-        },
-        {
           "date": "2027-01-04",
           "start": "11:30",
           "end": "13:00",
@@ -1000,6 +994,12 @@
           "start": "11:30",
           "end": "13:00",
           "person": "Vorklinik EF_MED WS 25-II"
+        },
+        {
+          "date": "2027-01-27",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED WS 25-V"
         }
       ]
     },
@@ -1007,12 +1007,6 @@
       "id": "P4.13L",
       "bookings": [
         {
-          "date": "2026-12-05",
-          "start": "12:00",
-          "end": "15:00",
-          "person": "Frau  Stubert"
-        },
-        {
           "date": "2027-01-04",
           "start": "11:30",
           "end": "13:00",
@@ -1047,6 +1041,12 @@
           "start": "11:30",
           "end": "13:00",
           "person": "Vorklinik EF_MED WS 25-II"
+        },
+        {
+          "date": "2027-01-27",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_MED WS 25-V"
         }
       ]
     },
@@ -1524,12 +1524,6 @@
       "id": "AP2.08",
       "bookings": [
         {
-          "date": "2026-12-05",
-          "start": "10:00",
-          "end": "15:30",
-          "person": "WF Smart-Watch basierte Erfassung von Kreislaufparametern WS 26/27"
-        },
-        {
           "date": "2026-12-07",
           "start": "13:45",
           "end": "16:15",
@@ -1564,6 +1558,12 @@
           "start": "09:45",
           "end": "12:00",
           "person": "EF_P_WS26-1"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "13:30",
+          "end": "15:00",
+          "person": "Forschungskolloquium"
         }
       ]
     },
@@ -1618,18 +1618,6 @@
       "id": "AP2.12",
       "bookings": [
         {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "13:30",
-          "person": "MP_WS2026"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "13:30",
-          "end": "18:00",
-          "person": "MP_WS2026"
-        },
-        {
           "date": "2026-12-06",
           "start": "09:00",
           "end": "13:30",
@@ -1658,6 +1646,18 @@
           "start": "19:00",
           "end": "20:30",
           "person": "MED Tutorien SoSe26"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "EF_MPT_SoSe26"
+        },
+        {
+          "date": "2026-12-08",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "EF_MPT_SoSe26"
         }
       ]
     },
@@ -1668,12 +1668,6 @@
     {
       "id": "KM2.01",
       "bookings": [
-        {
-          "date": "2026-12-05",
-          "start": "08:00",
-          "end": "18:00",
-          "person": "Herr Tischer"
-        },
         {
           "date": "2026-12-07",
           "start": "09:00",
@@ -1709,6 +1703,12 @@
           "start": "19:00",
           "end": "20:30",
           "person": "MED WS26 Tutorien"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "HMUEF Klinik S24-S-IV"
         }
       ]
     },
