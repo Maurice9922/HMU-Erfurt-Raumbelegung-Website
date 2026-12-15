@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:00:02.473321+01:00",
+  "updatedAt": "2026-12-15T01:00:02.240873+01:00",
   "rooms": [
     {
       "id": "P2.04",
@@ -1517,12 +1517,6 @@
       "id": "AP2.08",
       "bookings": [
         {
-          "date": "2026-12-14",
-          "start": "10:00",
-          "end": "16:00",
-          "person": "Frau  Drzewicki"
-        },
-        {
           "date": "2026-12-15",
           "start": "10:00",
           "end": "16:00",
@@ -1557,6 +1551,12 @@
           "start": "09:45",
           "end": "11:15",
           "person": "EF_KPP_WS26-2"
+        },
+        {
+          "date": "2027-01-05",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "EF_KPP_WS26-1"
         }
       ]
     },
@@ -1611,12 +1611,6 @@
       "id": "AP2.12",
       "bookings": [
         {
-          "date": "2026-12-14",
-          "start": "08:00",
-          "end": "20:00",
-          "person": "Herr Tischer"
-        },
-        {
           "date": "2026-12-15",
           "start": "08:00",
           "end": "20:00",
@@ -1651,6 +1645,12 @@
           "start": "19:00",
           "end": "20:30",
           "person": "MED Tutorien SoSe26"
+        },
+        {
+          "date": "2027-01-05",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "EF_MPT_SoSe26"
         }
       ]
     },
@@ -1709,12 +1709,6 @@
       "id": "KM2.02-03",
       "bookings": [
         {
-          "date": "2026-12-14",
-          "start": "10:00",
-          "end": "11:30",
-          "person": "Frau  Drzewicki"
-        },
-        {
           "date": "2027-01-04",
           "start": "08:45",
           "end": "10:15",
@@ -1749,6 +1743,12 @@
           "start": "13:45",
           "end": "16:15",
           "person": "EF_KPP_WS26-2"
+        },
+        {
+          "date": "2027-01-04",
+          "start": "19:00",
+          "end": "20:30",
+          "person": "ZM_Tutorien_WS26"
         }
       ]
     },
@@ -1803,18 +1803,6 @@
       "id": "KM2.08",
       "bookings": [
         {
-          "date": "2026-12-14",
-          "start": "08:00",
-          "end": "23:00",
-          "person": "Frau  Dr. Witter"
-        },
-        {
-          "date": "2026-12-14",
-          "start": "08:30",
-          "end": "15:30",
-          "person": "Vorklinik EF_MED SS 25 - Vorlesungen"
-        },
-        {
           "date": "2026-12-15",
           "start": "07:00",
           "end": "18:00",
@@ -1843,6 +1831,18 @@
           "start": "19:00",
           "end": "20:30",
           "person": "MED Tutorien SoSe26"
+        },
+        {
+          "date": "2027-01-04",
+          "start": "15:30",
+          "end": "17:00",
+          "person": "HMUEF Klinik WS23 Vorlesungen"
+        },
+        {
+          "date": "2027-01-04",
+          "start": "19:00",
+          "end": "20:30",
+          "person": "MED WS 25 Tutorien"
         }
       ]
     },
