@@ -1,15 +1,9 @@
 {
-  "updatedAt": "2026-12-16T01:00:02.174096+01:00",
+  "updatedAt": "2026-12-17T01:00:02.064999+01:00",
   "rooms": [
     {
       "id": "P2.04",
       "bookings": [
-        {
-          "date": "2026-12-16",
-          "start": "10:00",
-          "end": "13:00",
-          "person": "Frau  Dr. rer. nat. Lange"
-        },
         {
           "date": "2026-12-17",
           "start": "10:00",
@@ -45,6 +39,12 @@
           "start": "13:45",
           "end": "17:00",
           "person": "EF_Med_SoSe26-1b"
+        },
+        {
+          "date": "2027-01-07",
+          "start": "09:45",
+          "end": "13:00",
+          "person": "EF_Med_SoSe26-2b"
         }
       ]
     },
@@ -1564,12 +1564,6 @@
       "id": "AP2.09",
       "bookings": [
         {
-          "date": "2026-12-16",
-          "start": "10:00",
-          "end": "16:00",
-          "person": "Frau  Drzewicki"
-        },
-        {
           "date": "2027-01-04",
           "start": "19:00",
           "end": "20:30",
@@ -1604,18 +1598,18 @@
           "start": "08:00",
           "end": "10:15",
           "person": "HMUEF Klinik WS24-P-2b"
+        },
+        {
+          "date": "2027-01-07",
+          "start": "10:45",
+          "end": "13:00",
+          "person": "HMUEF Klinik WS24-P-2a"
         }
       ]
     },
     {
       "id": "AP2.12",
       "bookings": [
-        {
-          "date": "2026-12-16",
-          "start": "08:00",
-          "end": "20:00",
-          "person": "Herr Tischer"
-        },
         {
           "date": "2026-12-17",
           "start": "08:00",
@@ -1651,6 +1645,12 @@
           "start": "09:45",
           "end": "11:15",
           "person": "EF_MPT_SoSe26"
+        },
+        {
+          "date": "2027-01-05",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "EF_MPT_SoSe26"
         }
       ]
     },
@@ -1680,6 +1680,12 @@
           "person": "MED WS26 Tutorien"
         },
         {
+          "date": "2027-01-06",
+          "start": "14:00",
+          "end": "18:00",
+          "person": "Frau  Töpfer"
+        },
+        {
           "date": "2027-01-07",
           "start": "08:00",
           "end": "10:15",
@@ -1696,12 +1702,6 @@
           "start": "10:30",
           "end": "12:45",
           "person": "HMUEF Klinik WS24-P-1a"
-        },
-        {
-          "date": "2027-01-07",
-          "start": "10:30",
-          "end": "12:45",
-          "person": "HMUEF Klinik WS24-P-2b"
         }
       ]
     },
