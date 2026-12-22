@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:00:03.285691+01:00",
+  "updatedAt": "2026-12-22T01:00:03.221872+01:00",
   "rooms": [
     {
       "id": "P2.04",
@@ -684,18 +684,6 @@
         },
         {
           "date": "2027-01-04",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-04",
-          "start": "11:30",
-          "end": "13:00",
-          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-04",
           "start": "11:30",
           "end": "13:00",
           "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
@@ -711,6 +699,18 @@
           "start": "19:00",
           "end": "20:30",
           "person": "ZM_Tutorien_WS26"
+        },
+        {
+          "date": "2027-01-07",
+          "start": "08:00",
+          "end": "09:30",
+          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
+        },
+        {
+          "date": "2027-01-07",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
         }
       ]
     },
@@ -1336,11 +1336,29 @@
         },
         {
           "date": "2027-01-04",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
+        },
+        {
+          "date": "2027-01-04",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
+        },
+        {
+          "date": "2027-01-04",
           "start": "13:45",
           "end": "15:15",
           "person": "Vorklinik EF_MED WS 25 - Vorlesungen"
         },
         {
+          "date": "2027-01-04",
+          "start": "16:15",
+          "end": "17:00",
+          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
+        },
+        {
           "date": "2027-01-05",
           "start": "08:00",
           "end": "09:30",
@@ -1351,24 +1369,6 @@
           "start": "08:00",
           "end": "09:30",
           "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-05",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED S 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-05",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-05",
-          "start": "12:00",
-          "end": "15:15",
-          "person": "Frau  HMU EF"
         }
       ]
     },
@@ -1383,11 +1383,29 @@
         },
         {
           "date": "2027-01-04",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
+        },
+        {
+          "date": "2027-01-04",
+          "start": "11:30",
+          "end": "13:00",
+          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
+        },
+        {
+          "date": "2027-01-04",
           "start": "13:45",
           "end": "15:15",
           "person": "Vorklinik EF_MED WS 25 - Vorlesungen"
         },
         {
+          "date": "2027-01-04",
+          "start": "16:15",
+          "end": "17:00",
+          "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
+        },
+        {
           "date": "2027-01-05",
           "start": "08:00",
           "end": "09:30",
@@ -1398,24 +1416,6 @@
           "start": "08:00",
           "end": "09:30",
           "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-05",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_MED S 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-05",
-          "start": "09:45",
-          "end": "11:15",
-          "person": "Vorklinik EF_ZM SS 26 - Vorlesungen"
-        },
-        {
-          "date": "2027-01-05",
-          "start": "12:00",
-          "end": "15:15",
-          "person": "Frau  HMU EF"
         }
       ]
     },
