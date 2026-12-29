@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:00:02.057161+01:00",
+  "updatedAt": "2026-12-29T01:00:02.402336+01:00",
   "rooms": [
     {
       "id": "P2.04",
@@ -561,15 +561,15 @@
         },
         {
           "date": "2027-01-05",
-          "start": "12:15",
-          "end": "13:45",
-          "person": "Vorklinik EF_MED WS 26-VI"
-        },
-        {
-          "date": "2027-01-05",
           "start": "14:00",
           "end": "15:30",
           "person": "Vorklinik EF_MED WS 26-VII"
+        },
+        {
+          "date": "2027-01-06",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 25-II"
         }
       ]
     },
@@ -608,15 +608,15 @@
         },
         {
           "date": "2027-01-05",
-          "start": "12:15",
-          "end": "13:45",
-          "person": "Vorklinik EF_MED WS 26-VI"
-        },
-        {
-          "date": "2027-01-05",
           "start": "14:00",
           "end": "15:30",
           "person": "Vorklinik EF_MED WS 26-VII"
+        },
+        {
+          "date": "2027-01-06",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_MED WS 25-II"
         }
       ]
     },
@@ -1517,12 +1517,6 @@
       "id": "AP2.08",
       "bookings": [
         {
-          "date": "2026-12-28",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED Tutorien SoSe26"
-        },
-        {
           "date": "2026-12-30",
           "start": "19:00",
           "end": "20:30",
@@ -1557,6 +1551,12 @@
           "start": "13:45",
           "end": "15:15",
           "person": "EF_P_WS25-1"
+        },
+        {
+          "date": "2027-01-05",
+          "start": "13:45",
+          "end": "15:15",
+          "person": "EF_P_WS25-2"
         }
       ]
     },
