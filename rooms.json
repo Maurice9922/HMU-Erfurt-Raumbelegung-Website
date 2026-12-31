@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:00:01.785608+01:00",
+  "updatedAt": "2026-12-31T01:00:01.491915+01:00",
   "rooms": [
     {
       "id": "P2.04",
@@ -1517,12 +1517,6 @@
       "id": "AP2.08",
       "bookings": [
         {
-          "date": "2026-12-30",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED SS25 Tutorien"
-        },
-        {
           "date": "2027-01-04",
           "start": "19:00",
           "end": "20:30",
@@ -1557,6 +1551,12 @@
           "start": "13:45",
           "end": "15:15",
           "person": "EF_P_WS25-2"
+        },
+        {
+          "date": "2027-01-05",
+          "start": "15:30",
+          "end": "17:00",
+          "person": "EF_P_WS25-1"
         }
       ]
     },
@@ -1803,12 +1803,6 @@
       "id": "KM2.08",
       "bookings": [
         {
-          "date": "2026-12-30",
-          "start": "19:00",
-          "end": "20:30",
-          "person": "MED WS 25 Tutorien"
-        },
-        {
           "date": "2026-12-31",
           "start": "19:00",
           "end": "20:30",
@@ -1843,6 +1837,12 @@
           "start": "09:45",
           "end": "11:15",
           "person": "Vorklinik EF_MED WS 26 - Vorlesungen"
+        },
+        {
+          "date": "2027-01-05",
+          "start": "09:45",
+          "end": "11:15",
+          "person": "Vorklinik EF_ZM WS 26 - Vorlesungen"
         }
       ]
     },
